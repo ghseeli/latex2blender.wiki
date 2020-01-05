@@ -1,5 +1,3 @@
-# Installation
-
 1. If you do not already have [LaTeX](https://www.latex-project.org/) installed on your computer, please [install](https://www.latex-project.org/get/#tex-distributions) it. Note, latex2blender calls the command-line utility [dvisvgm](https://dvisvgm.de/), which comes bundled with most TeX distributions. If after following these installation steps, latex2blender is still not working, then it is probably because the TeX distribution you have installed does not come with dvisvgm (or dvisvgm is not located in the right folder).
 
 2. Navigate to the [latest release](https://github.com/ghseeli/latex2blender/releases) and download latex2blender.py
