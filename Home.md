@@ -1,5 +1,3 @@
-# Home
-
 Welcome to the latex2blender wiki!
 
 ![](https://github.com/ghseeli/latex2blender/blob/master/latex2blender.png)
