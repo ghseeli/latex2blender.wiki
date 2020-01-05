@@ -1,4 +1,4 @@
-**late2blender Wiki**
+**latex2blender Wiki**
 
 * [Home](https://github.com/ghseeli/latex2blender/wiki)
 
