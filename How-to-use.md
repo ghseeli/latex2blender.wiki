@@ -1,5 +1,3 @@
-# How to use
-
 In the 3D Viewport with object mode selected, latex2blender appears as a panel in the sidebar. Type "n" to open the sidebar.
 
 ### Simple example:
