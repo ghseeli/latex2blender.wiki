@@ -1,8 +1,8 @@
 **late2blender Wiki**
 
-*[Home](https://github.com/ghseeli/latex2blender/wiki)
+* [Home](https://github.com/ghseeli/latex2blender/wiki)
 
-*[Installation](https://github.com/ghseeli/latex2blender/wiki/Installation)
+* [Installation](https://github.com/ghseeli/latex2blender/wiki/Installation)
 
-*[How to use](https://github.com/ghseeli/latex2blender/wiki/How-to-use)
+* [How to use](https://github.com/ghseeli/latex2blender/wiki/How-to-use)
 
